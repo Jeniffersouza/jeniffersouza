@@ -1,18 +1,18 @@
-# Olá, eu sou a Jeniffer Souza 👋
+# Hi, I'm Jeniffer Souza 👋
 
-**QA Engineer** · Santa Catarina, Brasil · ela/dela
+**QA Engineer** · Santa Catarina, Brazil · she/her
 
-Trabalho com qualidade de software e automação de testes. Neste perfil você encontra projetos com testes de interface, integração e unidade, usando BDD e Page Object Model.
+I work with software quality and test automation. Here you will find projects with UI, integration and unit tests, using BDD and the Page Object Model.
 
-## 🧪 Projetos em destaque
+## 🧪 Featured projects
 
-| Projeto | O que mostra | Ferramentas |
+| Project | What it shows | Tools |
 |---|---|---|
-| [playwright](https://github.com/Jeniffersouza/playwright) | Login com credenciais válidas e inválidas no Automation Exercise, com cenários em português | Playwright, Cucumber, TypeScript, Page Object Model |
-| [testes_senai](https://github.com/Jeniffersouza/testes_senai) | Testes unitários, de integração e ponta a ponta em um gerenciador de tarefas | Jest, Supertest, Cypress, TypeScript |
-| [cypress_curso](https://github.com/Jeniffersouza/cypress_curso) | Cenários em Gherkin para um cadastro de imagens ([aplicação original de Erick Wendel](https://github.com/ErickWendel/vanilla-js-web-app-example)) | Gherkin, BDD |
+| [playwright](https://github.com/Jeniffersouza/playwright) | Login with valid and invalid credentials on Automation Exercise, with scenarios written in Portuguese | Playwright, Cucumber, TypeScript, Page Object Model |
+| [testes_senai](https://github.com/Jeniffersouza/testes_senai) | Unit, integration and end-to-end tests for a task manager | Jest, Supertest, Cypress, TypeScript |
+| [cypress_curso](https://github.com/Jeniffersouza/cypress_curso) | Gherkin scenarios for an image registration form ([original app by Erick Wendel](https://github.com/ErickWendel/vanilla-js-web-app-example)) | Gherkin, BDD |
 
-## 🛠️ Ferramentas
+## 🛠️ Tools
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
@@ -22,13 +22,13 @@ Trabalho com qualidade de software e automação de testes. Neste perfil você e
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🌱 Estudando agora
+## 🌱 Currently learning
 
-Automação de testes com Playwright e Cypress.
+Test automation with Playwright and Cypress.
 
-## 📫 Contato
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jenifferbsouza/)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ajenifferbsouza@gmail.com)
 
-![Animação do gráfico de contribuições](https://raw.githubusercontent.com/Jeniffersouza/jeniffersouza/output/github-contribution-grid-snake.svg)
+![Contribution graph animation](https://raw.githubusercontent.com/Jeniffersouza/jeniffersouza/output/github-contribution-grid-snake.svg)
