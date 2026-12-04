@@ -2,15 +2,11 @@
 
 **QA Engineer** · Santa Catarina, Brazil · she/her
 
-I work with software quality and test automation. Here you will find projects with UI, integration and unit tests, using BDD and the Page Object Model.
+I work with software quality and test automation.
 
 ## 🧪 Featured projects
 
-| Project | What it shows | Tools |
-|---|---|---|
-| [playwright](https://github.com/Jeniffersouza/playwright) | Login with valid and invalid credentials on Automation Exercise, with scenarios written in Portuguese | Playwright, Cucumber, TypeScript, Page Object Model |
-| [testes_senai](https://github.com/Jeniffersouza/testes_senai) | Unit, integration and end-to-end tests for a task manager | Jest, Supertest, Cypress, TypeScript |
-| [cypress_curso](https://github.com/Jeniffersouza/cypress_curso) | Gherkin scenarios for an image registration form ([original app by Erick Wendel](https://github.com/ErickWendel/vanilla-js-web-app-example)) | Gherkin, BDD |
+🚧 New QA portfolio in progress.
 
 ## 🛠️ Tools
 
