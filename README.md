@@ -1,12 +1,12 @@
 # Hi, I'm Jeniffer Souza 👋
 
-**QA Engineer** · Santa Catarina, Brazil · she/her
+**QA Engineer** · Netherlands 
 
 I work with software quality and test automation.
 
 ## 🧪 Featured projects
 
-🚧 New QA portfolio in progress.
+
 
 ## 🛠️ Tools
 
@@ -20,7 +20,7 @@ I work with software quality and test automation.
 
 ## 🌱 Currently learning
 
-Test automation with Playwright and Cypress.
+Test automation with Playwright.
 
 ## 📫 Contact
 
