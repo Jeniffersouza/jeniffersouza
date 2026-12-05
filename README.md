@@ -6,21 +6,27 @@ I work with software quality and test automation.
 
 ## 🧪 Featured projects
 
+| Project | What it shows |
+| --- | --- |
+| [**playwright-saucedemo**](https://github.com/Jeniffersouza/playwright-saucedemo) | End-to-end UI tests for an online store: login, cart, sorting and checkout. **70 tests** on Chromium, Firefox, WebKit, Pixel 7 and iPhone 14. Page Object Model, fixtures, CI with GitHub Actions and **2 bug reports**. |
+| [**api-tests-restful-booker**](https://github.com/Jeniffersouza/api-tests-restful-booker) | API tests for a hotel booking API: auth, full CRUD, filters, permissions and invalid input. **31 tests** in CI, **13 bugs** found and documented in **4 bug reports**. |
 
+**How I work:** I explore the application first, then automate. I keep tests independent and stable, run them in CI on every push, and write clear bug reports with steps, evidence and impact.
 
 ## 🛠️ Tools
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## 🌱 Currently learning
 
-Test automation with Playwright.
+Going deeper into Playwright: UI and API testing, CI pipelines, and keeping tests stable across browsers.
 
 ## 📫 Contact
 
