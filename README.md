@@ -8,6 +8,7 @@ I work with software quality and test automation.
 
 | Project | What it shows |
 | --- | --- |
+| [**playwright-conecta-lutas**](https://github.com/Jeniffersouza/playwright-conecta-lutas) | BDD tests in **Gherkin** for Conecta Lutas, a real jiu-jitsu championship platform I built with my team and put back online for free. **25 tests** (browser + API), each scenario traced to a requirement. CI with GitHub Actions. Real bugs found, such as a broken signup and write endpoints with no login check, with **3 bug reports**. |
 | [**playwright-saucedemo**](https://github.com/Jeniffersouza/playwright-saucedemo) | End-to-end UI tests for an online store: login, cart, sorting and checkout. **70 tests** on Chromium, Firefox, WebKit, Pixel 7 and iPhone 14. Page Object Model, fixtures, CI with GitHub Actions and **2 bug reports**. |
 | [**api-tests-restful-booker**](https://github.com/Jeniffersouza/api-tests-restful-booker) | API tests for a hotel booking API: auth, full CRUD, filters, permissions and invalid input. **31 tests** in CI, **13 bugs** found and documented in **4 bug reports**. |
 
